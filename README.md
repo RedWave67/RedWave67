@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm RedWave67 ☕
 
-<!--
-**RedWave67/RedWave67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer · native Vietnamese, learning Finnish
 
-Here are some ideas to get you started:
+Morning, I'm a full-stack engineer. Building a game engine. Enjoys writing Swift & iOS. Never far from home labs. Native Estonian, fluent Finnish.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Lua, TypeScript, React & Node.js, Ruby, Bash, Java & Kotlin
+
+**Languages:** Native Indonesian, fluent Thai
+
+**Curious about:** type systems and CSS
+
+**About me:** Web developer · Python & Flask.
+
+**Fun fact:** I read changelogs for fun.
